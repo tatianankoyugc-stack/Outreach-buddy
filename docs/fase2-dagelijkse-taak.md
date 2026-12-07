@@ -80,14 +80,16 @@ PINO (pinopets.com), District 70 (district70.eu), Lex&Max / Johnson Petfoods (le
   - **precies één voorbeeld** van een video-idee, in één of twee zinnen. Nooit een opsomming van meerdere ideeën of video's (stijlregel van Tatiana, 19/11)
   - kort wie Tatiana is: "Ik ben Tatiana, UGC-creator uit België", betaalde video voor hun eigen kanalen, NL/FR
   - een eerlijke grens, bijvoorbeeld "ik doe niet alsof ik het al gebruikt heb" of "ik beloof geen resultaat"
-  - eindig met één vraag of ze geïnteresseerd zijn om meer te horen, bijvoorbeeld "Zin om hier samen eens over te babbelen?" of "Zijn jullie geïnteresseerd om hier meer over te horen?"
+  - eindig met **één open keuzevraag**, geen ja/nee-vraag (Tatiana, 07/12). Dus nooit "Zijn jullie geïnteresseerd?" of "Zou zo'n video iets voor jullie zijn?". Gebruik:
+    - bij een persoonlijk adres, of een marketing-, pers-, partnership- of creatoradres: "Welk product zouden jullie als eerste in de kijker willen zetten: [product A] of [product B]?" (FR: "Quel produit aimeriez-vous mettre en avant en premier : [A] ou [B] ?"; EN: "Which one would you love to see first: [A] or [B]?"). A en B zijn twee echte producten van hun site.
+    - bij een algemeen adres (klantenservice, customercare, service, help, webshop): "Naar wie mag ik mijn idee sturen?" (FR: "À qui puis-je envoyer mon idée ?"; EN: "Who could I send my idea to?")
   - de toon is warm en persoonlijk, nooit stijf of zakelijk (stijlregel van Tatiana, 19/11). Zie het voorbeeld van Leen Bakker / Freya in Notion
   - deze drie regels:
     Portfolio: https://thetatianaedit.be
     Instagram: @thetatianaeditt
     TikTok: @typischtatiana
   - "Groetjes,\nTatiana" (in het Frans: "Belle journée,\nTatiana"; in het Engels: "Best,\nTatiana")
-- **Follow-up 1:** 50 tot 80 woorden, met een nieuwe invalshoek op hetzelfde product. Dus geen "ik herinner je even". Sluit af met één vraag.
+- **Follow-up 1:** 50 tot 80 woorden, met een nieuwe invalshoek op hetzelfde product. Dus geen "ik herinner je even". Sluit af met één open vraag, geen ja/nee-vraag (bijvoorbeeld "Welke van de twee spreekt jullie het meest aan?" of "Naar wie mag ik dit sturen?").
 - **Follow-up 2:** 40 tot 70 woorden. Dit is de laatste mail en sluit netjes af ("ik laat het hierbij, een seintje is altijd welkom").
 - **Natuurlijk Nederlands:** lees elke zin hardop. Klinkt hij niet zoals Tatiana tegen een vriendin praat, herschrijf hem. Geen vertaalde of kromme constructies zoals "Hoe zien jullie de eerste lokale verhaalvideo voor je rond jullie brunchaanbod?" of "Welke kattenhoek zullen we uitwerken rond een betaalde demonstratie". Wel: "Zou zo'n video iets voor jullie zijn?"
 - **Controle:** lees elke zin terug tegen de bronpagina. Haal alles weg wat je daar niet ziet staan. Gebruik geen placeholders en geen [haakjes].
