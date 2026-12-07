@@ -43,7 +43,8 @@ Database "Tatiana's Outreach Buddy", data source `collection://32a5fb7f-bced-4e2
   - lijsten en gidsen zoals "Belgische merken om te steunen", "lokale webshops Gent/Antwerpen", "Dutch design merken", cadeaugidsen en blogs met merkentips
   - merken die andere Belgische of Nederlandse UGC-creators of influencers taggen op Instagram en TikTok
   - Franstalige Belgische merken (Brussel, Wallonië): Tatiana pitcht ook in het Frans
-  - verdeel over de niches: per run minstens 3 merken in "Katten en huisdieren", "Beauty en verzorging", "Mode en accessoires", "Huis en interieur" en "Food en koffie"
+  - verdeel over de niches: per run minstens 3 merken in "Beauty en verzorging", "Mode en accessoires", "Huis en interieur" en "Food en koffie"
+  - **Geen huisdierenmerken (Tatiana, 07/12):** zoek en pitch geen merken in "Katten en huisdieren" en zet geen DM's met huisdieren klaar, tot Tatiana zelf zegt dat het weer mag. Haal huisdieren ook uit pitches voor andere merken (geen "met mijn kat").
 - **Sla over:**
   - alcohol en gokken
   - medische claims of supplementen met gezondheidsbeloftes
@@ -54,6 +55,10 @@ Database "Tatiana's Outreach Buddy", data source `collection://32a5fb7f-bced-4e2
 ### 3. Controleer op duplicaten, vóór je iets toevoegt
 - **In Notion:** zoek op merknaam én op het domein van de website en van het e-mailadres. Bestaat het merk al, sla het dan over.
 - **In Gmail:** zoek `in:anywhere` op het domein (`to:@domein OR from:@domein`) en op de merknaam. Is er eerder contact geweest, sla het merk dan over.
+- **Op de lijst hieronder:** deze merken zijn op 07/12 op Tatiana's vraag uit Notion verwijderd. Benader ze nooit opnieuw en voeg ze niet opnieuw toe.
+
+#### Niet meer benaderen: huisdieren (verwijderd uit Notion op 07/12)
+PINO (pinopets.com), District 70 (district70.eu), Lex&Max / Johnson Petfoods (lexenmax.nl, johnsonpetfoods.nl), Ik miauw van jou (ikmiauwvanjou.be), Racat Design (racatdesign.be), Prins Petfoods (prinspetfoods.nl), Catit (catit.com), Pets Place (petsplace.nl), Beeztees (beeztees.nl), PetCura (petcura.nl), Yarrah (yarrah.com), Edgard & Cooper (edgardcooper.com), Tom&Co (tomandco.com), Flamingo Pet Products (flamingo.be), D&D HOME / Laroy Group (ddhome.nl, laroygroup.com), PeeWee (peeweeinternational.eu), myKotty (mykotty.eu), Smoofl (smoofl.com), Max & Molly (max-molly.com), PETLUX (petlux.nl), Vadigran (vadigran.com), Petrebels (petrebels.com), M-PETS (m-pets.com, mpets.eu), Maximo Boetiek (maximoboetiek.be), Catz'n Wood (catznwood.be), Dier & Thuis (dierenthuis.be), Wellness CORE / Wellness Pet (wellnesscore.eu, wellnesspet.com), Tabby Tijger (tabbytijger.com), RHR Pets (rhrpets.com), Nedis (nedis.com), Happy-House (happy-house.nl), Smølke (smolke.nl), Tommie the Cat (tommiethecat.com), Designed by Lotte (designedbylotte.nl), Rowenta Belgium (rowenta.be), greenPAWS (greenpaws.be), Renske (renske.com), Lekker in je Vacht (lekkerinjevacht.com).
 
 ### 4. Verifieer het contact
 - Open de officiële website en zoek een e-mailadres dat zichtbaar op de site staat. Een samenwerkings-, pers- of marketingadres heeft de voorkeur boven klantenservice.
