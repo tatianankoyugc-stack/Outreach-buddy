@@ -45,6 +45,7 @@ Database "Tatiana's Outreach Buddy", data source `collection://32a5fb7f-bced-4e2
   - Franstalige Belgische merken (Brussel, Wallonië): Tatiana pitcht ook in het Frans
   - verdeel over de niches: per run minstens 3 merken in "Beauty en verzorging", "Mode en accessoires", "Huis en interieur" en "Food en koffie"
   - **Geen huisdierenmerken (Tatiana, 07/12):** zoek en pitch geen merken in "Katten en huisdieren" en zet geen DM's met huisdieren klaar, tot Tatiana zelf zegt dat het weer mag. Haal huisdieren ook uit pitches voor andere merken (geen "met mijn kat").
+- **Haarproducten (Tatiana, 07/12):** Tatiana heeft 4C-haar. Pitch alleen haarproducten die echt gemaakt zijn voor krullend, kroes- of 4C-haar (het merk zegt dat zelf op de site). Bij andere haarmerken pitch je een ander product van het merk (bijvoorbeeld lippen of huid), of sla je het merk over.
 - **Sla over:**
   - alcohol en gokken
   - medische claims of supplementen met gezondheidsbeloftes
