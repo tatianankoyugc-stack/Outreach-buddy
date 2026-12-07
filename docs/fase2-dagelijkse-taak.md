@@ -79,6 +79,7 @@ PINO (pinopets.com), District 70 (district70.eu), Lex&Max / Johnson Petfoods (le
   - "Hey/Dag [Merk]-team," (in het Frans: "Bonjour l'équipe [Merk],")
   - één concreet product of één echt detail van hun site
   - **precies één voorbeeld** van een video-idee, in één of twee zinnen. Nooit een opsomming van meerdere ideeën of video's (stijlregel van Tatiana, 19/11)
+  - **Seizoenshoek: Q1, geen feestdagen (Tatiana, 07/12).** Merken hebben hun eindejaarscontent al klaar en plannen nu januari tot maart. Gebruik dus geen kerst-, cadeau- of feestdagenhoek. Kies, als het past bij het product: nieuw jaar / nieuwe routine, de **januarisolden** (koopjes, "wat ik in de solden kocht", must-haves), Dry January, Veganuary, Blue Monday / selfcare, **Valentijn** (cadeau, date night, galentine's), krokusvakantie / skivakantie, overgang winter naar lente. Ook in Follow-up 1 en 2. Vanaf 1 maart schuif je naar Q2 (lente, Pasen, Moederdag).
   - kort wie Tatiana is: "Ik ben Tatiana, UGC-creator uit België", betaalde video voor hun eigen kanalen, NL/FR
   - een eerlijke grens, bijvoorbeeld "ik doe niet alsof ik het al gebruikt heb" of "ik beloof geen resultaat"
   - eindig met **één open keuzevraag**, geen ja/nee-vraag (Tatiana, 07/12). Dus nooit "Zijn jullie geïnteresseerd?" of "Zou zo'n video iets voor jullie zijn?". Gebruik:
