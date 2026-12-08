@@ -28,6 +28,7 @@ Database "Tatiana's Outreach Buddy", data source `collection://32a5fb7f-bced-4e2
 
 ### 1. Bepaal het aantal merken
 - **Doel: minimaal 20 nieuwe merken per dag** (Tatiana, 03/12), maximaal 30.
+- **Elke werkdag, zonder uitzondering (Tatiana, 08/12):** van maandag tot vrijdag komen er elke dag minstens 20 nieuwe merken in Notion. Sla een run nooit over omdat er die dag al een run was. Tel eerst hoeveel merken vandaag al zijn toegevoegd ("Toegevoegd op" = vandaag) en vul aan tot minstens 20. Stuur dan geen tweede ochtendrapport, maar een kort aanvullingsrapport met onderwerp "Outreach Buddy — aanvulling JJJJ-MM-DD". Haal je de 20 niet, zeg dan in het rapport hoeveel en waarom.
 - Tel in Gmail de bounces van de laatste 7 dagen (`from:(mailer-daemon OR postmaster) newer_than:7d`).
   - **0 bounces:** 20 tot 30 merken.
   - **1 of meer bounces:** maximaal 10 merken (bescherming van je mailreputatie), en vermeld de bounces in het rapport.
