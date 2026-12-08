@@ -162,7 +162,7 @@ function sendFirst_(page) {
   var brand = txt_(page, 'Merk');
   var to = ((page.properties['E-mail'] && page.properties['E-mail'].email) || '').trim();
   var subject = txt_(page, 'Onderwerp');
-  var body = txt_(page, 'Eerste bericht');
+  var body = fixHandles_(txt_(page, 'Eerste bericht'));
 
   var problem = validate_(page, to, subject, body);
   if (problem) { block_(id, brand, problem); return; }
@@ -274,7 +274,7 @@ function threadIdFromUrl_(url) {
 function sendFollowup_(page) {
   var id = page.id, brand = txt_(page, 'Merk');
   var n = (page.properties['Aantal follow-ups'] && page.properties['Aantal follow-ups'].number) || 0;
-  var text = txt_(page, n === 0 ? 'Follow-up 1' : 'Follow-up 2');
+  var text = fixHandles_(txt_(page, n === 0 ? 'Follow-up 1' : 'Follow-up 2'));
   var threadId = threadIdFromUrl_(page.properties['Mailthread'].url);
   if (!threadId || !text) { log_('Follow-up overgeslagen ' + brand + ': thread of tekst ontbreekt'); return; }
   var thread = null;
@@ -567,6 +567,11 @@ function detectLang_(text) {
 function sel_(p, v) { return { property: p, select: { equals: v } }; }
 function chk_(p, v) { return { property: p, checkbox: { equals: v } }; }
 function rt_(s) { return { rich_text: [{ type: 'text', text: { content: String(s).slice(0, 1900) } }] }; }
+// Tatiana's TikTok is @thetatianaeditt (08/12). Oudere concepten in Notion noemen nog
+// @typischtatiana; die verbeteren we hier bij het verzenden, zodat geen enkele mail het oude handle draagt.
+function fixHandles_(text) {
+  return String(text || '').replace(/@typischtatiana/gi, '@thetatianaeditt');
+}
 function txt_(page, name) {
   var p = page.properties[name];
   if (!p) return '';
