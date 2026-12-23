@@ -77,14 +77,17 @@ PINO (pinopets.com), District 70 (district70.eu), Lex&Max / Johnson Petfoods (le
   - "Taal te bevestigen" als je twijfelt
 
 ### 5. Schrijf de teksten, in de taal van "Taal"
-- **Onderwerp:** kort en concreet, over één product of één detail.
+- **Onderwerp (salesstijl, Tatiana 23/12):** kort, specifiek en nieuwsgierig makend, geen clickbait. Speel in op de hook, het seizoen of hun koopbezwaar, bv. "Veganuary zonder frietsaus? Niet in België". Niet louter beschrijvend ("Een video over jullie tas").
 - **Doel (Tatiana, 23/12):** betaalde UGC-deals. Geen gifting, geen gratis proefvideo, geen complimentjes verzamelen. Pitch alleen merken met Matchscore 7 of hoger (koopkracht, contentbehoefte, match met Tatiana, bereikbaarheid). Een pitch die je ongewijzigd naar een ander merk zou kunnen sturen, mag niet vertrekken: gebruik minstens twee van deze vier: één concreet product, één recente lancering/campagne/post, één kans in hun huidige content (bv. geen NL/FR-content, geen demo's of reviews), de doelgroep of hun belangrijkste koopbezwaar.
 - **Eerste bericht (nieuw format, Tatiana 23/12): maximaal 110 woorden** zonder handtekening, in een **warme, directe, zelfverzekerde toon** met korte zinnen (zoals Tatiana praat; mag één emoji bevatten; geen clichés zoals "game changer", niet smeken), met deze opbouw:
   - "Hey/Dag [Merk]-team," (in het Frans: "Bonjour l'équipe [Merk],")
-  - begin meteen met het concrete product of je observatie, niet met een verhaal over Tatiana
+  - **Salesstijl (Tatiana 23/12, goedgekeurd voorbeeld Jasper's Sauzen):** het bericht mag NIET als een sjabloon klinken. Varieer de opening per merk: open met de hook zelf ("'…' Dat zijn de eerste 2 seconden van de video die ik voor jullie voor ogen heb."), met een scherpe observatie over hun product, of met de twijfel van hun klant. Gebruik nooit twee keer na elkaar dezelfde openingszin, en nooit "Op jullie site zag ik" als vaste opener.
+  - opbouw in 3 korte alinea's: (1) hook of observatie; (2) **waarom dit werkt voor dit merk**: noem het belangrijkste koopbezwaar of de twijfel van hun doelgroep ("De grootste twijfel bij … is meestal …") of een kans in hun content die je echt gezien hebt, en zeg in één zin wat er in de video gebeurt dat die twijfel wegneemt; (3) **wat Tatiana levert**: "Ik maak verticale video's van 20-35 seconden met script, opname en montage, in het Nederlands en Frans, klaar voor jullie socials of ads." (mag licht variëren)
+  - begin nooit met een verhaal over Tatiana
   - **precies één concept** (nooit een opsomming van meerdere ideeën, stijlregel 19/11): de **hook voor de eerste 2 seconden** (letterlijk, tussen aanhalingstekens) en in één zin wat er in de video gebeurt
   - **Seizoenshoek: Q1, geen feestdagen (Tatiana, 07/12).** Merken hebben hun eindejaarscontent al klaar en plannen nu januari tot maart. Gebruik dus geen kerst-, cadeau- of feestdagenhoek. Kies, als het past bij het product: nieuw jaar / nieuwe routine, de **januarisolden** (koopjes, "wat ik in de solden kocht", must-haves), Dry January, Veganuary, Blue Monday / selfcare, **Valentijn** (cadeau, date night, galentine's), krokusvakantie / skivakantie, overgang winter naar lente. Ook in Follow-up 1 en 2. Vanaf 1 maart schuif je naar Q2 (lente, Pasen, Moederdag).
-  - kort wie Tatiana is, in één zin: "Ik ben Tatiana, UGC-creator uit België en ik maak betaalde video's voor merkkanalen, in het Nederlands en Frans."
+  - geen aparte zin "Ik ben Tatiana, UGC-creator…" meer: de leverzin in alinea 3 en de handtekening zeggen genoeg
+  - bewijs: alleen echte voorbeelden of samenwerkingen die Tatiana zelf heeft opgegeven (nog niet ingevuld, dus voorlopig weglaten; nooit verzinnen)
   - geen prijs in het eerste bericht (die komt pas als ze reageren, zie "Aanbod en prijzen")
   - eindig met **precies één makkelijke vraag** (Tatiana, 23/12):
     - bij een persoonlijk adres, of een marketing-, pers-, partnership- of creatoradres: "Zal ik het concept in 3 bullets voor jullie uitwerken, of past een korte call deze week beter?" (FR: "Je vous détaille le concept en 3 points, ou un petit appel cette semaine vous convient mieux ?"; EN: "Shall I outline the concept in 3 bullets, or would a quick call this week suit you better?")
@@ -96,7 +99,7 @@ PINO (pinopets.com), District 70 (district70.eu), Lex&Max / Johnson Petfoods (le
     Instagram: @thetatianaeditt
     TikTok: @thetatianaeditt
   - "Groetjes,\nTatiana" (in het Frans: "Belle journée,\nTatiana"; in het Engels: "Best,\nTatiana")
-- **Follow-up 1:** 40 tot 70 woorden. Voeg waarde toe: een **tweede hook of een tweede concept** op hetzelfde product, eventueel met een seizoenshoek. Dus geen "ik herinner je even" of "heb je mijn mail gezien?". Sluit af met één makkelijke vraag (bijvoorbeeld "Welke hook spreekt jullie het meest aan?" of "Naar wie mag ik dit sturen?").
+- **Follow-up 1:** 40 tot 70 woorden. Voeg waarde toe: een **tweede hook of een tweede concept** op hetzelfde product, eventueel met een seizoenshoek, plus in één zin waarom die hoek werkt voor hun klant. Dus geen "ik herinner je even" of "heb je mijn mail gezien?". Sluit af met één makkelijke vraag (bijvoorbeeld "Welke hook spreekt jullie het meest aan?" of "Naar wie mag ik dit sturen?").
 - **Follow-up 2:** 30 tot 60 woorden. Dit is de laatste mail en sluit vriendelijk af: "Ik sluit het hier af, maar als jullie later UGC nodig hebben, denk gerust aan mij." Daarna stoppen.
 - **Controle vóór je de rij opslaat:** klinkt het als Tatiana en niet als een template? Staat er minstens één specifiek detail over dit merk in? Is het aanbod betaald en concreet? Is er precies één call-to-action? Is de contactroute geverifieerd? Eén keer nee: herschrijf.
 - **Natuurlijk Nederlands:** lees elke zin hardop. Klinkt hij niet zoals Tatiana tegen een vriendin praat, herschrijf hem. Geen vertaalde of kromme constructies zoals "Hoe zien jullie de eerste lokale verhaalvideo voor je rond jullie brunchaanbod?" of "Welke kattenhoek zullen we uitwerken rond een betaalde demonstratie". Wel: "Zou zo'n video iets voor jullie zijn?"
@@ -150,11 +153,10 @@ Je verstuurt **nooit** zelf een DM en gebruikt geen tool die DM's verstuurt. Ins
 **Per kandidaat:**
 1. **Zoek het Instagramprofiel.** Gebruik alleen een link die op de officiële website staat (footer, contactpagina). Zet die in het veld "Instagram". Vind je geen link op de site, sla het merk dan over. Raad nooit een handle.
 2. **Controleer dat het merk nooit benaderd werd.** Kijk in Gmail en in Notion: Mailthread moet leeg zijn, "DM verstuurd" moet uit staan.
-3. **"DM-tekst"** (maximaal 4 korte zinnen, in de taal van Taal, in de toon van Tatiana):
-   - begroeting
-   - één concreet product of detail van hun site, met één video-idee
-   - "Ik ben Tatiana, UGC-creator uit België en ik maak betaalde video's voor merkkanalen"
-   - één vraag, bijvoorbeeld: "Mag ik je mijn idee en portfolio mailen, of naar wie mag ik het sturen?"
+3. **"DM-tekst"** (60 tot 80 woorden, in de taal van Taal, nog menselijker en directer dan een mail; salesstijl Tatiana 23/12):
+   - één observatie over hun product, één idee met de hook tussen aanhalingstekens en waarom het werkt voor hun klant, één vraag
+   - kort wat Tatiana doet, verweven in de tekst (bv. "Ik maak betaalde video's voor merken, in het Nederlands en Frans"), geen vaste sjabloonzin
+   - eindig met één makkelijke vraag, bv. "Zal ik het concept in 3 bullets uitwerken?" of "Naar wie mag ik het concept in 3 bullets sturen?"
    - geen links in de eerste DM; de portfolio komt pas als ze antwoorden
 4. **"DM follow-up"** (maximaal 2 zinnen): vriendelijk, met een nieuwe invalshoek. Dus geen "ik herinner je even".
 5. **"DM verstuurd" en "DM-datum"** vul je alleen in als Zernio het bewijst (zie "Instagram-inbox lezen" hieronder). Gok nooit.
