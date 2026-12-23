@@ -50,7 +50,7 @@ Database "Tatiana's Outreach Buddy", data source `collection://32a5fb7f-bced-4e2
 - **Geen restaurants of horeca (Tatiana, 08/12):** zoek en pitch geen restaurants, brasseries, bistro's, lunchbars, koffiehuizen, brunchbars of bars. Die hebben zelden UGC-budget. Koffiebranders en foodmerken met een eigen webshop mogen wel. Nooit benaderen: **De Sonne** (Tatiana kent hen persoonlijk, ze willen dit niet).
 - **Haarproducten (Tatiana, 07/12):** Tatiana heeft 4C-haar. Pitch alleen haarproducten die echt gemaakt zijn voor krullend, kroes- of 4C-haar (het merk zegt dat zelf op de site). Bij andere haarmerken pitch je een ander product van het merk (bijvoorbeeld lippen of huid), of sla je het merk over.
 - **Sla over:**
-  - alcohol en gokken
+  - gokken (alcohol mag wel, Tatiana 23/12: bv. wijnmerken; geen pitch die op minderjarigen mikt of overmatig drinken toont)
   - medische claims of supplementen met gezondheidsbeloftes
   - grote ketens zonder creatorprogramma
   - onduidelijke webshops
