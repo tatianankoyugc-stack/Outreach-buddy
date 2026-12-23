@@ -14,7 +14,8 @@
  *  - Na verzending: meteen terugschrijven (3 pogingen); lukt dat niet, dan onthoudt het script
  *    dit duurzaam en probeert het de volgende run opnieuw. Rij blijft vergrendeld.
  *  - Onbekende fout = rij blijft vergrendeld met FOUT-melding en komt in je dagrapport.
- *  - Follow-ups: max 2, pas 4 kalenderdagen na de ECHTE Gmail-verzenddatum, alleen in
+ *  - Follow-ups: max 2. Follow-up 1 op dag 3, follow-up 2 op dag 14 (11 dagen na follow-up 1),
+ *    gerekend vanaf de ECHTE Gmail-verzenddatum, alleen in
  *    de bestaande thread en alleen naar de oorspronkelijke ontvanger, nooit bij antwoord,
  *    afwijzing, bounce of "Niet meer contacteren".
  *  - Gmail-quotum wordt vóór elke mail gecontroleerd.
@@ -30,7 +31,8 @@ var CFG = {
   DAILY_CAP_FIRST: 50,           // nieuwe pitches per werkdag (harde bovengrens)
   BATCH_SIZE: 8,                 // per run (houdt de run onder de 6 minuten)
   PAUSE_MS: 25000,               // pauze tussen mails
-  FOLLOWUP_DAYS: 4,
+  FOLLOWUP_DAYS: 3,              // dagen tot follow-up 1 (Tatiana, 23/12: dag 3)
+  FOLLOWUP_GAPS: [3, 11],        // wachttijd vóór FU1 en FU2, telkens na de vorige eigen mail (= dag 3 en dag 14)
   MAX_FOLLOWUPS: 2,
   WINDOW_START: 9, WINDOW_END: 17, // Brussels-uren, ma-vr
   TZ: 'Europe/Brussels',
@@ -308,7 +310,7 @@ function sendFollowup_(page) {
   }
   if (!lastMine) { return; }
   var days = (Date.now() - lastMine.getDate().getTime()) / 86400000;
-  if (days < CFG.FOLLOWUP_DAYS) { return; } // echte verzenddatum, niet de geplande
+  if (days < gapFor_(n)) { return; } // echte verzenddatum, niet de geplande
 
   // Ontvanger = de oorspronkelijke ontvanger van de eerste mail, en die moet overeenkomen met Notion.
   var to = msgs[0].getTo();
@@ -337,7 +339,7 @@ function sendFollowup_(page) {
     'Status': { select: { name: done === 1 ? 'Follow-up 1 verzonden' : 'Follow-up 2 verzonden' } },
     'Laatste contact': { date: { start: iso_(now) } },
     'Follow-upstatus': { select: { name: done >= CFG.MAX_FOLLOWUPS ? 'Gestopt' : 'Wacht op antwoord' } },
-    'Volgende actie': done >= CFG.MAX_FOLLOWUPS ? { date: null } : { date: { start: addDays_(now, CFG.FOLLOWUP_DAYS) } },
+    'Volgende actie': done >= CFG.MAX_FOLLOWUPS ? { date: null } : { date: { start: addDays_(now, gapFor_(done)) } },
     'Verzendcontrole': rt_('FOLLOW-UP ' + done + ' VERZONDEN ' + iso_(now) + ' in thread ' + threadId)
   };
   if (!updateWithRetry_(id, props)) { queueWriteback_(id, props); }
@@ -584,6 +586,7 @@ function selName_(page, name) {
 }
 function chkVal_(page, name) { var p = page.properties[name]; return !!(p && p.checkbox); }
 function iso_(d) { return Utilities.formatDate(d, 'UTC', "yyyy-MM-dd'T'HH:mm:ss'Z'"); }
+function gapFor_(n) { var g = CFG.FOLLOWUP_GAPS || []; return g[n] != null ? g[n] : CFG.FOLLOWUP_DAYS; }
 function addDays_(d, n) { return Utilities.formatDate(new Date(d.getTime() + n * 86400000), CFG.TZ, 'yyyy-MM-dd'); }
 function log_(s) { console.log(s); LOG_BUF_.push(s); }
 function dayKey_() { return Utilities.formatDate(new Date(), CFG.TZ, 'yyyyMMdd'); }
