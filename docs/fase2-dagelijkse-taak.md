@@ -65,7 +65,7 @@ Database "Tatiana's Outreach Buddy", data source `collection://32a5fb7f-bced-4e2
 PINO (pinopets.com), District 70 (district70.eu), Lex&Max / Johnson Petfoods (lexenmax.nl, johnsonpetfoods.nl), Ik miauw van jou (ikmiauwvanjou.be), Racat Design (racatdesign.be), Prins Petfoods (prinspetfoods.nl), Catit (catit.com), Pets Place (petsplace.nl), Beeztees (beeztees.nl), PetCura (petcura.nl), Yarrah (yarrah.com), Edgard & Cooper (edgardcooper.com), Tom&Co (tomandco.com), Flamingo Pet Products (flamingo.be), D&D HOME / Laroy Group (ddhome.nl, laroygroup.com), PeeWee (peeweeinternational.eu), myKotty (mykotty.eu), Smoofl (smoofl.com), Max & Molly (max-molly.com), PETLUX (petlux.nl), Vadigran (vadigran.com), Petrebels (petrebels.com), M-PETS (m-pets.com, mpets.eu), Maximo Boetiek (maximoboetiek.be), Catz'n Wood (catznwood.be), Dier & Thuis (dierenthuis.be), Wellness CORE / Wellness Pet (wellnesscore.eu, wellnesspet.com), Tabby Tijger (tabbytijger.com), RHR Pets (rhrpets.com), Nedis (nedis.com), Happy-House (happy-house.nl), Smølke (smolke.nl), Tommie the Cat (tommiethecat.com), Designed by Lotte (designedbylotte.nl), Rowenta Belgium (rowenta.be), greenPAWS (greenpaws.be), Renske (renske.com), Lekker in je Vacht (lekkerinjevacht.com).
 
 ### 4. Verifieer het contact
-- Open de officiële website en zoek een e-mailadres dat zichtbaar op de site staat. Een samenwerkings-, pers- of marketingadres heeft de voorkeur boven klantenservice.
+- Open de officiële website en zoek een e-mailadres dat zichtbaar op de site staat. Zoek eerst actief naar een marketing-, partnerships-, social-, pers- of creatoradres (contact-, pers-, over-ons- en vacaturepagina's). Alleen als dat er niet is, gebruik je het algemene adres (Tatiana, 23/12).
 - **Geen verifieerbaar adres gevonden:**
   - Kanaal = "Instagram DM", Verzendwijze = "Handmatig"
   - E-mail blijft leeg
@@ -78,27 +78,36 @@ PINO (pinopets.com), District 70 (district70.eu), Lex&Max / Johnson Petfoods (le
 
 ### 5. Schrijf de teksten, in de taal van "Taal"
 - **Onderwerp:** kort en concreet, over één product of één detail.
-- **Eerste bericht:** 140 tot 200 woorden, in een **warme, persoonlijke en informele toon** (zoals Tatiana praat: alsof een vriendin je iets laat zien; mag één emoji bevatten), met deze opbouw:
+- **Doel (Tatiana, 23/12):** betaalde UGC-deals. Geen gifting, geen gratis proefvideo, geen complimentjes verzamelen. Pitch alleen merken met Matchscore 7 of hoger (koopkracht, contentbehoefte, match met Tatiana, bereikbaarheid). Een pitch die je ongewijzigd naar een ander merk zou kunnen sturen, mag niet vertrekken: gebruik minstens twee van deze vier: één concreet product, één recente lancering/campagne/post, één kans in hun huidige content (bv. geen NL/FR-content, geen demo's of reviews), de doelgroep of hun belangrijkste koopbezwaar.
+- **Eerste bericht (nieuw format, Tatiana 23/12): maximaal 110 woorden** zonder handtekening, in een **warme, directe, zelfverzekerde toon** met korte zinnen (zoals Tatiana praat; mag één emoji bevatten; geen clichés zoals "game changer", niet smeken), met deze opbouw:
   - "Hey/Dag [Merk]-team," (in het Frans: "Bonjour l'équipe [Merk],")
-  - één concreet product of één echt detail van hun site
-  - **precies één voorbeeld** van een video-idee, in één of twee zinnen. Nooit een opsomming van meerdere ideeën of video's (stijlregel van Tatiana, 19/11)
+  - begin meteen met het concrete product of je observatie, niet met een verhaal over Tatiana
+  - **precies één concept** (nooit een opsomming van meerdere ideeën, stijlregel 19/11): de **hook voor de eerste 2 seconden** (letterlijk, tussen aanhalingstekens) en in één zin wat er in de video gebeurt
   - **Seizoenshoek: Q1, geen feestdagen (Tatiana, 07/12).** Merken hebben hun eindejaarscontent al klaar en plannen nu januari tot maart. Gebruik dus geen kerst-, cadeau- of feestdagenhoek. Kies, als het past bij het product: nieuw jaar / nieuwe routine, de **januarisolden** (koopjes, "wat ik in de solden kocht", must-haves), Dry January, Veganuary, Blue Monday / selfcare, **Valentijn** (cadeau, date night, galentine's), krokusvakantie / skivakantie, overgang winter naar lente. Ook in Follow-up 1 en 2. Vanaf 1 maart schuif je naar Q2 (lente, Pasen, Moederdag).
-  - kort wie Tatiana is: "Ik ben Tatiana, UGC-creator uit België", betaalde video voor hun eigen kanalen, NL/FR
-  - een eerlijke grens, bijvoorbeeld "ik doe niet alsof ik het al gebruikt heb" of "ik beloof geen resultaat"
-  - eindig met **één open keuzevraag**, geen ja/nee-vraag (Tatiana, 07/12). Dus nooit "Zijn jullie geïnteresseerd?" of "Zou zo'n video iets voor jullie zijn?". Gebruik:
-    - bij een persoonlijk adres, of een marketing-, pers-, partnership- of creatoradres: "Welk product zouden jullie als eerste in de kijker willen zetten: [product A] of [product B]?" (FR: "Quel produit aimeriez-vous mettre en avant en premier : [A] ou [B] ?"; EN: "Which one would you love to see first: [A] or [B]?"). A en B zijn twee echte producten van hun site.
-    - bij een algemeen adres (klantenservice, customercare, service, help, webshop): "Naar wie mag ik mijn idee sturen?" (FR: "À qui puis-je envoyer mon idée ?"; EN: "Who could I send my idea to?")
-  - de toon is warm en persoonlijk, nooit stijf of zakelijk (stijlregel van Tatiana, 19/11). Zie het voorbeeld van Leen Bakker / Freya in Notion
+  - kort wie Tatiana is, in één zin: "Ik ben Tatiana, UGC-creator uit België en ik maak betaalde video's voor merkkanalen, in het Nederlands en Frans."
+  - geen prijs in het eerste bericht (die komt pas als ze reageren, zie "Aanbod en prijzen")
+  - eindig met **precies één makkelijke vraag** (Tatiana, 23/12):
+    - bij een persoonlijk adres, of een marketing-, pers-, partnership- of creatoradres: "Zal ik het concept in 3 bullets voor jullie uitwerken, of past een korte call deze week beter?" (FR: "Je vous détaille le concept en 3 points, ou un petit appel cette semaine vous convient mieux ?"; EN: "Shall I outline the concept in 3 bullets, or would a quick call this week suit you better?")
+    - bij een algemeen adres (klantenservice, customercare, service, help, webshop): "Naar wie mag ik het concept in 3 bullets sturen?" (FR: "À qui puis-je envoyer le concept en 3 points ?"; EN: "Who could I send the concept to in 3 bullets?")
+  - de toon is warm en menselijk, nooit stijf of zakelijk (stijlregel van Tatiana, 19/11). Zie het voorbeeld van Leen Bakker / Freya in Notion
+  - schrijf in de ik-vorm, als Tatiana. Vermeld nooit dat een AI of tool meeschrijft. Verzin nooit klanten, resultaten, volgersaantallen of ervaring.
   - deze drie regels:
     Portfolio: https://thetatianaedit.be
     Instagram: @thetatianaeditt
     TikTok: @thetatianaeditt
   - "Groetjes,\nTatiana" (in het Frans: "Belle journée,\nTatiana"; in het Engels: "Best,\nTatiana")
-- **Follow-up 1:** 50 tot 80 woorden, met een nieuwe invalshoek op hetzelfde product. Dus geen "ik herinner je even". Sluit af met één open vraag, geen ja/nee-vraag (bijvoorbeeld "Welke van de twee spreekt jullie het meest aan?" of "Naar wie mag ik dit sturen?").
-- **Follow-up 2:** 40 tot 70 woorden. Dit is de laatste mail en sluit netjes af ("ik laat het hierbij, een seintje is altijd welkom").
+- **Follow-up 1:** 40 tot 70 woorden. Voeg waarde toe: een **tweede hook of een tweede concept** op hetzelfde product, eventueel met een seizoenshoek. Dus geen "ik herinner je even" of "heb je mijn mail gezien?". Sluit af met één makkelijke vraag (bijvoorbeeld "Welke hook spreekt jullie het meest aan?" of "Naar wie mag ik dit sturen?").
+- **Follow-up 2:** 30 tot 60 woorden. Dit is de laatste mail en sluit vriendelijk af: "Ik sluit het hier af, maar als jullie later UGC nodig hebben, denk gerust aan mij." Daarna stoppen.
+- **Controle vóór je de rij opslaat:** klinkt het als Tatiana en niet als een template? Staat er minstens één specifiek detail over dit merk in? Is het aanbod betaald en concreet? Is er precies één call-to-action? Is de contactroute geverifieerd? Eén keer nee: herschrijf.
 - **Natuurlijk Nederlands:** lees elke zin hardop. Klinkt hij niet zoals Tatiana tegen een vriendin praat, herschrijf hem. Geen vertaalde of kromme constructies zoals "Hoe zien jullie de eerste lokale verhaalvideo voor je rond jullie brunchaanbod?" of "Welke kattenhoek zullen we uitwerken rond een betaalde demonstratie". Wel: "Zou zo'n video iets voor jullie zijn?"
 - **Controle:** lees elke zin terug tegen de bronpagina. Haal alles weg wat je daar niet ziet staan. Gebruik geen placeholders en geen [haakjes].
 - **Bestaande rijen:** vul bij rijen met Status "Verzonden" of "Follow-up 1 verzonden" en Follow-upstatus "Wacht op antwoord" een lege Follow-up 1 of 2 aan, in dezelfde taal en stijl als hun Eerste bericht. Lees dat Eerste bericht eerst.
+
+### 5b. Aanbod en prijzen (Tatiana, 23/12)
+Gebruik dit in antwoordconcepten, nooit in het eerste bericht.
+- **Losse video:** vanaf **€190** per video (verticaal, 20 tot 35 seconden, met script, opname en montage). **Nooit onder €150.** Pakketten: zie `docs/maandpakket.md` (2 video's per maand €380, 4 video's per maand €700, minimum 3 maanden, excl. btw).
+- **Altijd apart, nooit automatisch inbegrepen:** gebruik voor paid ads (€75 per 30 dagen per video), whitelisting / TikTok Spark Ads / Meta Partnership Ads, posten op Tatiana's eigen kanalen, exclusiviteit, ruwe beelden (€100), extra hook-variatie (€40), extra taal NL/FR (€50), extra revisies (hoeveel revisierondes inbegrepen zijn, moet Tatiana nog bevestigen: noem dus geen aantal).
+- **Nooit** een gratis proefvideo. Te weinig budget? Verklein de scope (minder video's, geen ads-rechten), geef geen willekeurige korting.
 
 ### 6. Zet de rij klaar in Notion
 Maak per merk een nieuwe rij met deze velden:
@@ -174,6 +183,15 @@ Het script registreert een antwoord pas wanneer de volgende follow-up gepland st
   - **Laatste reactie:** datum + samenvatting van maximaal 15 woorden + Gmail-thread-ID
   - **Duidelijk nee** (geen interesse, geen budget, planning vol): Status "Afgesloten", Follow-upstatus "Gestopt", Niet meer contacteren AAN, Reactiecategorie "Definitieve weigering", "Geen budget", "Tijdelijk geen samenwerkingen" of "Geen match", Volgende stap "Niets meer sturen"
   - **Interesse, prijsvraag of ja:** Status "In gesprek", Follow-upstatus "Gestopt", Reactiecategorie "Geïnteresseerd", "Offerte gevraagd" of "Meer informatie gevraagd". Schrijf een antwoordconcept in Gmail (als reply in de thread, nooit versturen) en zet Volgende stap op "Antwoordconcept staat klaar in Gmail"
+  - **Hoe het antwoordconcept eruitziet (Tatiana, 23/12).** Elk concept eindigt met één duidelijke volgende stap (een betaald pakket, een call of een concrete datum), nooit met een vaag "laat maar weten":
+    - *Interesse:* stel maximaal 3 vragen (aantal video's, deadline, organisch of paid ads) en stel een concreet pakket voor (zie 5b)
+    - *Prijsvraag:* vraag kort de scope en geef een duidelijke prijs, met gebruiksrechten apart vermeld
+    - *"Stuur je portfolio":* thetatianaedit.be plus één relevant voorbeeld, en eindig met een vraag over hun product of deadline
+    - *Alleen gifting / gratis product:* bedank vriendelijk, leg uit dat Tatiana betaalde samenwerkingen doet, en stel een klein betaald instappakket voor (1 video vanaf €190)
+    - *Geen budget / niet nu:* vraag wanneer het wel relevant wordt en zet die datum in Volgende stap
+    - *Verkeerde persoon:* vraag wie verantwoordelijk is voor marketing of partnerships
+    - *Bezwaar over prijs:* verdedig de waarde kort en stel een kleinere scope voor, geen willekeurige korting
+  - **Escalatie: schrijf géén concept, maar zet het merk bovenaan het rapport** als een merk onder €150 wil gaan, een contract, exclusiviteit of onbeperkte gebruiksrechten vraagt, een deadline vraagt die Tatiana niet bevestigd heeft, persoonsgegevens, betaling of een handtekening nodig heeft, of als het antwoord boos, juridisch of onduidelijk is.
   - **Doorverwijzing naar een ander adres of platform:** Status "Reactie ontvangen", Reactiecategorie "Doorverwezen", Volgende stap met het nieuwe adres of platform
   - **Automatisch antwoord** ("we hebben je mail ontvangen", afwezig): alleen Reactiecategorie "Automatische ontvangstbevestiging" en Laatste reactie; Status en Follow-upstatus blijven staan
 - Vind je rijen met Status "Reactie ontvangen" maar een lege Reactiecategorie? Lees dat antwoord en werk de rij op dezelfde manier bij (maximaal 15 per run, oudste eerst).
